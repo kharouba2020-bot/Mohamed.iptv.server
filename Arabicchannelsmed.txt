@@ -1,0 +1,27 @@
+Al Jazeera Arabic | https://www.youtube.com/@AlJazeeraArabic/live
+Al Jazeera Mubasher | https://www.youtube.com/@AlJazeeraMubasher/live
+Al Jazeera Documentary | https://www.youtube.com/@AlJazeeraDocumentary/live
+Al Arabiya | https://www.youtube.com/@AlArabiya/live
+Al Hadath | https://www.youtube.com/@AlHadath/live
+Sky News Arabia | https://www.youtube.com/@skynewsarabia/live
+Al Araby TV | https://www.youtube.com/@AlarabyTv_News/live
+Asharq News | https://www.youtube.com/@AsharqNews/live
+BBC News Arabic | https://www.youtube.com/@BBCNewsArabic/live
+France 24 Arabic | https://www.youtube.com/@FRANCE24Arabic/live
+DW Arabic | https://www.youtube.com/@DWArabic/live
+TRT Arabi | https://www.youtube.com/@TRTArabi/live
+Alghad TV | https://www.youtube.com/@alghadtv/live
+Quran TV (Makkah) | https://www.youtube.com/@saudiqurantv/live
+Sunnah TV (Madinah) | https://www.youtube.com/@saudisunnahtv/live
+https://iptv-org.github.io/iptv/countries/sy.m3u
+https://iptv-org.github.io/iptv/countries/dz.m3u
+https://iptv-org.github.io/iptv/countries/eg.m3u
+https://iptv-org.github.io/iptv/countries/fr.m3u
+https://iptv-org.github.io/iptv/countries/sa.m3u
+https://iptv-org.github.io/iptv/countries/ae.m3u
+https://shahid.mbc.net/ar/livestream/MBC1/livechannel-387248
+https://shahid.mbc.net/ar/livestream/MBC-Drama/livechannel-387251
+https://shahid.mbc.net/ar/livestream/MBC-Plus-Drama/livechannel-387296
+https://shahid.mbc.net/ar/livestream/MBC-Masr/livechannel-387290
+https://shahid.mbc.net/ar/livestream/MBC-Masr2/livechannel-387293
+https://shahid.mbc.net/ar/livestream/%D9%85%D8%B5%D8%B1-%D8%AF%D8%B1%D8%A7%D9%85%D8%A7/livechannel-49923122575716
